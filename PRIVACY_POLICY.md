@@ -1,6 +1,6 @@
 # Privacy Policy — MoodFeedNews
 
-**Last updated: [release date of version 1.2.0]**
+**Last updated: December 25, 2026**
 
 This Privacy Policy describes how the MoodFeedNews mobile application ("the App", "we", "our") handles information when you use it. By using the App you agree to the practices described here.
 
